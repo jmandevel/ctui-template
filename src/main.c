@@ -5,9 +5,7 @@
 
 #define SMILEY_CODEPOINT 9786
 
-int main(int argc, char **argv) {
-  (void)argc;
-  (void)argv;
+int main() {
 
   CTUI_Context *ctx = CTUI_createContext();
   CTUI_Console *ncurses_console = NULL;
